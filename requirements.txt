@@ -1,0 +1,29 @@
+MyBestResort dependency reference
+================================
+
+This is a React + Vite (Node.js/npm) project, not a Python project.
+This file is included as a readable dependency checklist only; npm does not
+install packages from requirements.txt, and `pip install -r requirements.txt`
+should NOT be used for this project.
+
+Install all frontend dependencies in one command from the frontend directory:
+    npm install
+
+Or run the included Windows helper from this project root:
+    install-dependencies.bat
+
+The authoritative dependency manifest is:
+    frontend/package.json
+
+Runtime required:
+    Node.js and npm
+
+Frontend dependencies listed in frontend/package.json:
+    react
+    react-dom
+    react-router-dom
+    lucide-react
+    tailwindcss
+    @tailwindcss/vite
+    vite
+    @vitejs/plugin-react
